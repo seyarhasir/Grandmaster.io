@@ -1,0 +1,5 @@
+{
+  "name": "Grandmaster IO",
+  "description": "A real-time, multiplayer chess application featuring a modern dark UI, strict move validation, and instant synchronization via Firestore.",
+  "requestFramePermissions": []
+}
